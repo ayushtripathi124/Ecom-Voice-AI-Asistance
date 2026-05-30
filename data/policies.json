@@ -1,0 +1,48 @@
+{
+  "returns": {
+    "allowed": true,
+    "window_days": 7,
+    "conditions": [
+      "Item must be unused and in original condition",
+      "Original packaging required",
+      "Tags and labels must be intact",
+      "Electronics must include all original accessories"
+    ],
+    "non_returnable_items": [
+      "Innerwear",
+      "Customized products",
+      "Perishable goods",
+      "Digital downloads"
+    ],
+    "process": [
+      "Initiate return request from your order page",
+      "Pack the item securely in original packaging",
+      "A pickup will be scheduled within 24-48 hours",
+      "Refund will be initiated after quality check"
+    ]
+  },
+  "refunds": {
+    "method": "original payment method",
+    "processing_time_days": 5,
+    "details": {
+      "upi": "Refund credited within 2-3 business days",
+      "credit_card": "Refund credited within 5-7 business days",
+      "debit_card": "Refund credited within 5-7 business days",
+      "wallet": "Instant refund to wallet balance"
+    }
+  },
+  "shipping": {
+    "standard_delivery_days": "5-7 business days",
+    "express_delivery_days": "2-3 business days",
+    "free_shipping_threshold": 499,
+    "currency": "INR"
+  },
+  "cancellation": {
+    "allowed_before_shipping": true,
+    "allowed_after_shipping": false,
+    "note": "Orders can only be cancelled before they are shipped. Once shipped, you may return the item after delivery."
+  },
+  "support_hours": "9 AM - 6 PM IST",
+  "support_email": "support@ecommerce-demo.com",
+  "support_phone": "+91-1800-123-4567"
+}

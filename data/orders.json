@@ -1,0 +1,67 @@
+[
+  {
+    "order_id": "ORD123",
+    "user_id": "U1",
+    "user_name": "Anurag",
+    "status": "delivered",
+    "item": "Wireless Headphones",
+    "price": 2499,
+    "currency": "INR",
+    "order_date": "2026-03-15",
+    "delivery_date": "2026-03-20",
+    "return_window_days": 7,
+    "tracking_id": "TRK9001"
+  },
+  {
+    "order_id": "ORD124",
+    "user_id": "U1",
+    "user_name": "Anurag",
+    "status": "in_transit",
+    "item": "Running Shoes",
+    "price": 3999,
+    "currency": "INR",
+    "order_date": "2026-03-25",
+    "expected_delivery": "2026-03-30",
+    "tracking_id": "TRK9002"
+  },
+  {
+    "order_id": "ORD125",
+    "user_id": "U2",
+    "user_name": "Priya",
+    "status": "delivered",
+    "item": "Smart Watch",
+    "price": 7999,
+    "currency": "INR",
+    "order_date": "2026-03-05",
+    "delivery_date": "2026-03-10",
+    "return_window_days": 7,
+    "tracking_id": "TRK9003"
+  },
+  {
+    "order_id": "ORD126",
+    "user_id": "U2",
+    "user_name": "Priya",
+    "status": "cancelled",
+    "item": "Bluetooth Speaker",
+    "price": 1299,
+    "currency": "INR",
+    "order_date": "2026-03-18",
+    "cancellation_date": "2026-03-19",
+    "refund_status": "processed"
+  },
+  {
+    "order_id": "ORD127",
+    "user_id": "U1",
+    "user_name": "Anurag",
+    "status": "return_requested",
+    "item": "USB-C Hub",
+    "price": 1599,
+    "currency": "INR",
+    "order_date": "2026-03-10",
+    "delivery_date": "2026-03-14",
+    "return_window_days": 7,
+    "return_reason": "Defective product",
+    "return_status": "pickup_scheduled",
+    "pickup_date": "2026-03-28"
+  }
+]
