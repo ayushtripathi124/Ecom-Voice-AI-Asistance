@@ -91,7 +91,7 @@ Response:
 ## Assumptions
 
 1. **Fixed dataset**: The system uses a static JSON dataset (not a real database). Data is loaded in-memory at startup.
-2. **User identification**: Users can identify themselves naturally ("I'm Anurag" or "user U1"). Defaults to showing relevant results for all users.
+2. **User identification**: Users can identify themselves naturally ("I'm Echo" or "user U1"). Defaults to showing relevant results for all users.
 3. **Audio format**: Accepts common formats (wav, mp3, webm, ogg, flac, m4a). Browser recording uses WebM.
 4. **Single-turn conversations**: Each query is independent — no multi-turn memory. The LLM receives full context each time.
 5. **English only**: The Whisper model handles English well; other languages may work but aren't optimized for.
